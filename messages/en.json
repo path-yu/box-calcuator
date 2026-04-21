@@ -1,0 +1,53 @@
+{
+  "header": {
+    "title": "Industrial Box Calculator",
+    "subtitle": "Design and optimize custom equipment enclosures"
+  },
+  "equipment": {
+    "title": "Equipment Dimensions",
+    "subtitle": "Specify the physical dimensions of your equipment",
+    "width": "Width (m)",
+    "height": "Height (m)",
+    "depth": "Depth (m)",
+    "weight": "Weight (kg)",
+    "volume": "Volume",
+    "surfaceArea": "Surface Area"
+  },
+  "attachments": {
+    "title": "Attachments",
+    "subtitle": "Add cables, pipes, or other external components",
+    "addAttachment": "Add Attachment",
+    "name": "Name",
+    "protrusionX": "Protrusion X (m)",
+    "protrusionY": "Protrusion Y (m)",
+    "protrusionZ": "Protrusion Z (m)",
+    "weight": "Weight (kg)",
+    "remove": "Remove"
+  },
+  "materials": {
+    "title": "Material Settings",
+    "subtitle": "Configure box construction",
+    "wallThickness": "Wall Thickness (m)",
+    "clearance": "Clearance (m)"
+  },
+  "results": {
+    "title": "Calculation Results",
+    "subtitle": "Recommended box dimensions and analysis",
+    "innerDimensions": "Inner Box Dimensions",
+    "outerDimensions": "Outer Box Dimensions",
+    "totalWeight": "Total Weight",
+    "spaceEfficiency": "Space Efficiency",
+    "status": "Status"
+  },
+  "suggestions": {
+    "title": "Structural Recommendations",
+    "subtitle": "Design guidance based on your specifications",
+    "loadAnalysis": "Load Analysis",
+    "aspectRatioAnalysis": "Aspect Ratio Analysis",
+    "attachmentClearance": "Attachment Clearance",
+    "ventilation": "Ventilation Suggestion",
+    "warning": "Warning",
+    "critical": "Critical",
+    "good": "Good"
+  }
+}

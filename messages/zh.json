@@ -1,0 +1,53 @@
+{
+  "header": {
+    "title": "工业箱体计算器",
+    "subtitle": "设计和优化自定义设备外壳"
+  },
+  "equipment": {
+    "title": "设备尺寸",
+    "subtitle": "指定您的设备的物理尺寸",
+    "width": "宽度 (米)",
+    "height": "高度 (米)",
+    "depth": "深度 (米)",
+    "weight": "重量 (千克)",
+    "volume": "体积",
+    "surfaceArea": "表面积"
+  },
+  "attachments": {
+    "title": "附件",
+    "subtitle": "添加电缆、管道或其他外部组件",
+    "addAttachment": "添加附件",
+    "name": "名称",
+    "protrusionX": "突出部分 X (米)",
+    "protrusionY": "突出部分 Y (米)",
+    "protrusionZ": "突出部分 Z (米)",
+    "weight": "重量 (千克)",
+    "remove": "删除"
+  },
+  "materials": {
+    "title": "材料设置",
+    "subtitle": "配置箱体结构",
+    "wallThickness": "壁厚 (米)",
+    "clearance": "间隙 (米)"
+  },
+  "results": {
+    "title": "计算结果",
+    "subtitle": "推荐的箱体尺寸和分析",
+    "innerDimensions": "内箱尺寸",
+    "outerDimensions": "外箱尺寸",
+    "totalWeight": "总重量",
+    "spaceEfficiency": "空间利用率",
+    "status": "状态"
+  },
+  "suggestions": {
+    "title": "结构建议",
+    "subtitle": "基于您的规格的设计指导",
+    "loadAnalysis": "负荷分析",
+    "aspectRatioAnalysis": "宽高比分析",
+    "attachmentClearance": "附件间隙",
+    "ventilation": "通风建议",
+    "warning": "警告",
+    "critical": "严重",
+    "good": "良好"
+  }
+}
